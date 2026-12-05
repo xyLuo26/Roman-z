@@ -10,15 +10,15 @@ Instead of providing only a point estimate, the model predicts the complete post
 Directory Structure
 -------------------
 Roman-z/
-├── data/                        # Data folder
-│   ├── roman_train.dat          # Training set
-│   ├── roman_validation.dat     # Validation set (for early stopping & tuning)
-│   ├── roman_test.dat           # Test set
-│   ├── roman_test22.dat         # Test set for specific depth (22f)
-│   └──  roman_test25.dat         # Test set for standard depth (25f)
-├── Roman_z_LSTM.py              # Main script for model training and prediction
-├── roman_test25_lstm7.csv       # Model prediction output (for downstream analysis)
-└── README.md                   # This documentation
+├── data/                     # Data folder
+│   ├── roman_train.dat       # Training set
+│   ├── roman_validation.dat  # Validation set (for early stopping & tuning)
+│   ├── roman_test.dat        # Test set
+│   ├── roman_test22.dat      # Test set for specific depth (22f)
+│   └── roman_test25.dat      # Test set for standard depth (25f)
+├── Roman_z_LSTM.py           # Main script for model training and prediction
+├── roman_test25_lstm7.csv    # Model prediction output (for downstream analysis)
+└── README.md                 # This documentation
 
 Requirements & Dependencies
 ---------------------------
