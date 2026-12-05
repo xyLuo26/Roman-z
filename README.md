@@ -9,6 +9,7 @@ Instead of providing only a point estimate, the model predicts the complete post
 
 Directory Structure
 -------------------
+```text
 Roman-z/
 ├── data/
 │   ├── roman_train.dat        # Training set
@@ -19,6 +20,7 @@ Roman-z/
 ├── Roman_z_LSTM.py            # Main script for model training and prediction
 ├── roman_test25_lstm7.csv     # Model prediction output (for downstream analysis)
 └── README.md                  # This documentation
+```
 
 Requirements & Dependencies
 ---------------------------
