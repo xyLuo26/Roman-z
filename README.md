@@ -125,4 +125,4 @@ If you find this code or dataset helpful in your research, please cite our paper
 ## 8. Contact
 
 For questions regarding the code or paper, please open an issue on GitHub or contact the corresponding author:  
-**Hubing Xiao** (`hubing.xiao@outlook.com`)
+**Hubing Xiao** (`hubing.xiao@shnu.edu.cn`)
